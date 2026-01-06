@@ -1,0 +1,7 @@
+{
+    "name": "edu.tacc.testpackage",
+    "description": "testing",
+    "displayName": "TestPackage",
+    "unity": "2020.1",
+    "version": "0.1.0"
+}
